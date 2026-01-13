@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Promo Virtual Music Festival - Rasakan Irama Masa Depan</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    /* Custom styles for hero background */
+    .hero-section {
+      background: url('latar.webp') no-repeat center center;
+      background-size: cover;
+      height: 85vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 0, 0, 0.6);
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      text-align: center;
+      margin: 0 auto;
+    }
+    /* Features section with effect */
+    .feature-card:hover {
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transform: scale(1.05);
+      transition: all 0.3s ease;
+    }
+    /* Footer customization */
+    footer {
+      background-color: #212529;
+      color: #f8f9fa;
+      padding: 1.5rem 0;
+    }
+    footer .social-links a {
+      color: #17a2b8;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    footer .social-links a:hover {
+      color: #fff;
+    }
+    /* Custom form styling */
+    .form-control {
+      border-radius: 0.75rem;
+      border: 2px solid #28a745;
+    }
+    .btn-primary-custom {
+      background-color: #28a745;
+      border: none;
+      border-radius: 0.75rem;
+      font-weight: bold;
+      font-size: 1.1rem;
+      padding: 0.8rem 2rem;
+    }
+    .btn-primary-custom:hover {
+      background-color: #1e7e34;
+    }
+    /* Smooth scrolling for navigation */
+    html {
+      scroll-behavior: smooth;
+    }
+    /* Logo style */
+    .navbar-brand img {
+      filter: drop-shadow(0 0 5px rgba(40,167,69,0.5));
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#home">
+        <img src="logo musik.jpg" alt="Music note icon glowing in green neon colors" style="width: 50px; height: 50px; margin-right: 0.5rem;" />
+        Virtual Music Fest
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto fs-5">
+          <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#lineup">Barisan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1 class="display-1 fw-bold mb-4">Musik</h1>
+      <p class="lead fs-4 mb-4">Bergabunglah dalam festival musik virtual yang menghadirkan konser interaktif dengan teknologi canggih dan artis terbaik dunia.</p>
+      <a href="#about" class="btn btn-success btn-lg px-4 py-3 fs-5 fw-bold">Pelajari Lebih Lanjut</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 text-center">
+          <img src="lokal.jpg" alt="Crowd enjoying a virtual music concert with colorful lights and digital effects" class="img-fluid rounded shadow-lg" />
+        </div>
+        <div class="col-lg-7">
+          <h2 class="mb-4 fw-bold text-success"> Music Fest</h2>
+          <p class="fs-5">Virtual Music Fest adalah festival musik online yang menggabungkan teknologi realitas virtual dan streaming interaktif untuk menghadirkan pengalaman konser yang tak terlupakan.</p>
+          <p class="fs-5">Nikmati penampilan artis favorit Anda dari kenyamanan rumah dengan efek visual dan audio yang memukau, serta fitur interaktif untuk berinteraksi dengan penonton lain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lineup Section -->
+  <section id="lineup" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold text-info">Lineup Artis Terbaik</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card feature-card bg-secondary text-white border-light h-100">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=400&q=80" alt="DJ performing on stage with vibrant lights and crowd" class="card-img-top" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold text-info">DJ Neon Pulse</h5>
+              <p class="card-text">Rasakan dentuman musik elektronik yang memukau dengan visual laser dan efek cahaya yang spektakuler.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card feature-card bg-secondary text-white border-light h-100">
+            <img src="foto musik.jpg" alt="Band performing live with guitars and drums" class="card-img-top" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold text-info">The Virtual Strings</h5>
+              <p class="card-text">Band rock alternatif dengan penampilan live yang energik dan interaktif di dunia virtual.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card feature-card bg-secondary text-white border-light h-100">
+            <img src="genre musik..png" alt="Solo singer performing with microphone and spotlight" class="card-img-top" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold text-info">Luna Harmony</h5>
+              <p class="card-text">Penyanyi solo dengan suara merdu dan penampilan intim yang memukau di panggung virtual.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4 fw-bold text-success">Hubungi Kami untuk Tiket Virtual</h2>
+      <p class="text-center fs-5 mb-5">Ingin bergabung di Virtual Music Fest? Isi formulir di bawah ini untuk informasi lebih lanjut atau pemesanan tiket.</p>
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <form id="contact-form">
+            <div class="mb-3">
+              <label for="contact-name" class="form-label fw-bold">Nama Lengkap</label>
+              <input type="text" class="form-control" id="contact-name" placeholder="Masukkan nama Anda" required />
+            </div>
+            <div class="mb-3">
+              <label for="contact-email" class="form-label fw-bold">Alamat Email</label>
+              <input type="email" class="form-control" id="contact-email" placeholder="Masukkan email Anda" required />
+            </div>
+            <div class="mb-3">
+              <label for="contact-message" class="form-label fw-bold">Pesan</label>
+              <textarea class="form-control" id="contact-message" rows="5" placeholder="Tuliskan pesan atau pertanyaan Anda di sini" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary-custom w-100">Kirimkan Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-3">© 2024 Virtual Music Fest. Semua Hak Dilindungi. Menghubungkan Dunia Melalui Musik.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook" title="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook icon" style="width:30px; height:30px;" /></a>
+        <a href="#" aria-label="Twitter" title="Twitter"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter icon" style="width:30px; height:30px;" /></a>
+        <a href="#" aria-label="Instagram" title="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram icon" style="width:30px; height:30px;" /></a>
+        <a href="#" aria-label="YouTube" title="YouTube"><img src="https://cdn-icons-png.flaticon.com/512/733/733646.png" alt="YouTube icon" style="width:30px; height:30px;" /></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+      alert('Terima kasih telah menghubungi Virtual Music Fest! Kami akan merespons segera.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
